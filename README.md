@@ -1,3 +1,3 @@
 
-<div align="center"><b><span>High thoughts must have high language.</span></b><br><br><i> - Aristophanes</i></div>
-<br><br><kbd>Last updated:Sat Nov 28 19:11:02 2026</kbd>
+<div align="center"><b><span>My definition of success is control.</span></b><br><br><i> - Kenneth Branagh</i></div>
+<br><br><kbd>Last updated:Sun Nov 29 19:35:54 2026</kbd>
