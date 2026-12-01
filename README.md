@@ -1,3 +1,3 @@
 
-<div align="center"><b><span>My definition of success is control.</span></b><br><br><i> - Kenneth Branagh</i></div>
-<br><br><kbd>Last updated:Sun Nov 29 19:35:54 2026</kbd>
+<div align="center"><b><span>He who knows how to wait need make no concessions.</span></b><br><br><i> - Sigmund Freud</i></div>
+<br><br><kbd>Last updated:Tue Dec  1 00:26:28 2026</kbd>
