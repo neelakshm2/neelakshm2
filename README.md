@@ -1,3 +1,3 @@
 
-<div align="center"><b><span>He who knows how to wait need make no concessions.</span></b><br><br><i> - Sigmund Freud</i></div>
-<br><br><kbd>Last updated:Tue Dec  1 00:26:28 2026</kbd>
+<div align="center"><b><span>Absurdity is the ecstasy of intellectualism.</span></b><br><br><i> - Criss Jami</i></div>
+<br><br><kbd>Last updated:Wed Dec  2 09:33:07 2026</kbd>
