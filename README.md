@@ -1,3 +1,3 @@
 
-<div align="center"><b><span>If you want to be happy, set a goal that commands your thoughts, liberates your energy, and inspires your hopes.</span></b><br><br><i> - Andrew Carnegie</i></div>
-<br><br><kbd>Last updated:Sat Dec 12 04:37:17 2026</kbd>
+<div align="center"><b><span>To become what you are not, behave as you do not.</span></b><br><br><i> - T.S. Eliot</i></div>
+<br><br><kbd>Last updated:Sun Dec 13 03:23:18 2026</kbd>
