@@ -1,3 +1,3 @@
 
-<div align="center"><b><span>Start the day with love, spend the day with love, fill the day with love and end the day with love.</span></b><br><br><i> - Sathya Sai Baba</i></div>
-<br><br><kbd>Last updated:Fri Dec 18 16:58:23 2026</kbd>
+<div align="center"><b><span>Others have seen what is and asked why. I have seen what could be and asked why not</span></b><br><br><i> - Pablo Picasso</i></div>
+<br><br><kbd>Last updated:Sat Dec 19 16:06:06 2026</kbd>
