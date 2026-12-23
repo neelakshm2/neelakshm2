@@ -1,3 +1,3 @@
 
-<div align="center"><b><span>Facts are the enemy of truth.</span></b><br><br><i> - Miguel de Cervantes</i></div>
-<br><br><kbd>Last updated:Tue Dec 22 18:23:16 2026</kbd>
+<div align="center"><b><span>You are not only responsible for what you say, but also for what you do not say.</span></b><br><br><i> - Martin Luther</i></div>
+<br><br><kbd>Last updated:Wed Dec 23 18:16:58 2026</kbd>
