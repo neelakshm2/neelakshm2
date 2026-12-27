@@ -1,3 +1,3 @@
 
-<div align="center"><b><span>Preoccupied with a single leaf you won't see the tree.</span></b><br><br><i> - Unknown</i></div>
-<br><br><kbd>Last updated:Sat Dec 26 17:00:09 2026</kbd>
+<div align="center"><b><span>It's your life-but only if you make it so.</span></b><br><br><i> - Eleanor Roosevelt</i></div>
+<br><br><kbd>Last updated:Sun Dec 27 17:32:11 2026</kbd>
